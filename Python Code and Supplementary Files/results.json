@@ -1,0 +1,855 @@
+{
+ "data": {
+  "n": 48842,
+  "pos_rate": 0.23928176569346055,
+  "n_facts": 58,
+  "female_n": 16192,
+  "female_pos": 0.10925148221343874,
+  "male_pos": 0.3037672281776417,
+  "unknown": {
+   "workclass": 2799,
+   "occupation": 2809,
+   "native-country": 857
+  }
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "n_rules": {
+    "A": 16,
+    "B": 39,
+    "B-blind": 43
+   },
+   "baseline": {
+    "acc": 0.7606796779036441,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "bal": 0.5
+   },
+   "A": {
+    "acc": 0.8237341340248396,
+    "prec": 0.6157894736842106,
+    "rec": 0.7005988023952096,
+    "f1": 0.6554621848739496,
+    "bal": 0.7815365053511887,
+    "sel_f": 0.11962116532839201,
+    "sel_m": 0.347963662345616,
+    "spd": -0.22834249701722398,
+    "di": 0.3437748773019233,
+    "tpr_f": 0.5966228893058161,
+    "tpr_m": 0.7192333557498318,
+    "eod": -0.12261046644401574,
+    "agree": 1.0,
+    "cost_fc": 28.223693189572813,
+    "cost_bc": 9.67722123652245
+   },
+   "B": {
+    "acc": 0.8462535826395523,
+    "prec": 0.7557096247960848,
+    "rec": 0.5283718277730254,
+    "f1": 0.6219164289310287,
+    "bal": 0.7373176982231056,
+    "sel_f": 0.07988470249124974,
+    "sel_m": 0.21067673777687046,
+    "spd": -0.13079203528562072,
+    "di": 0.3791814100323516,
+    "tpr_f": 0.5084427767354597,
+    "tpr_m": 0.5319435104236718,
+    "eod": -0.02350073368821215,
+    "agree": 1.0,
+    "cost_fc": 45.176061143715025,
+    "cost_bc": 35.86290432646376
+   },
+   "B-blind": {
+    "acc": 0.8470724716800874,
+    "prec": 0.7453488372093023,
+    "rec": 0.5483319076133447,
+    "f1": 0.6318383440118285,
+    "bal": 0.7446961413010655,
+    "sel_f": 0.08091414453366276,
+    "sel_m": 0.22323160151066654,
+    "spd": -0.14231745697700376,
+    "di": 0.36246724919812257,
+    "tpr_f": 0.49530956848030017,
+    "tpr_m": 0.5578345662407532,
+    "eod": -0.06252499776045306,
+    "agree": 1.0,
+    "cost_fc": 50.217483281015426,
+    "cost_bc": 39.44056230380784
+   }
+  },
+  {
+   "seed": 1,
+   "n_rules": {
+    "A": 16,
+    "B": 40,
+    "B-blind": 37
+   },
+   "baseline": {
+    "acc": 0.7606796779036441,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "bal": 0.5
+   },
+   "A": {
+    "acc": 0.8222328374505254,
+    "prec": 0.6142350557244174,
+    "rec": 0.6914741944682065,
+    "f1": 0.6505700871898056,
+    "bal": 0.7774227525673767,
+    "sel_f": 0.1098556183301946,
+    "sel_m": 0.34663291139240504,
+    "spd": -0.23677729306221046,
+    "di": 0.31692206573493187,
+    "tpr_f": 0.5897959183673469,
+    "tpr_m": 0.707988067616838,
+    "eod": -0.11819214924949106,
+    "agree": 1.0,
+    "cost_fc": 28.18445475638051,
+    "cost_bc": 9.621400300259316
+   },
+   "B": {
+    "acc": 0.8426368227105228,
+    "prec": 0.7735763097949886,
+    "rec": 0.48417450812660395,
+    "f1": 0.5955804980708523,
+    "bal": 0.7197942604327288,
+    "sel_f": 0.06382088302992257,
+    "sel_m": 0.19139240506329114,
+    "spd": -0.12757152203336858,
+    "di": 0.33345567191560077,
+    "tpr_f": 0.44285714285714284,
+    "tpr_m": 0.49088498508452105,
+    "eod": -0.048027842227378215,
+    "agree": 1.0,
+    "cost_fc": 45.65244984304627,
+    "cost_bc": 37.02845639415859
+   },
+   "B-blind": {
+    "acc": 0.8438651562713252,
+    "prec": 0.7889995258416311,
+    "rec": 0.4744796122041631,
+    "f1": 0.5925925925925927,
+    "bal": 0.7172792786058942,
+    "sel_f": 0.06947060054404687,
+    "sel_m": 0.1799493670886076,
+    "spd": -0.11047876654456072,
+    "di": 0.3860563761240646,
+    "tpr_f": 0.4959183673469388,
+    "tpr_m": 0.4709976798143852,
+    "eod": 0.02492068753255361,
+    "agree": 1.0,
+    "cost_fc": 41.96349119694281,
+    "cost_bc": 34.289886720349394
+   }
+  },
+  {
+   "seed": 2,
+   "n_rules": {
+    "A": 16,
+    "B": 36,
+    "B-blind": 36
+   },
+   "baseline": {
+    "acc": 0.7606796779036441,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "bal": 0.5
+   },
+   "A": {
+    "acc": 0.8210045038897229,
+    "prec": 0.6138588356517259,
+    "rec": 0.6794981465640149,
+    "f1": 0.6450128569495196,
+    "bal": 0.772511251446536,
+    "sel_f": 0.11083693193501953,
+    "sel_m": 0.3414360126646921,
+    "spd": -0.23059908072967256,
+    "di": 0.3246199223977793,
+    "tpr_f": 0.5637065637065637,
+    "tpr_m": 0.6995650719304115,
+    "eod": -0.13585850822384782,
+    "agree": 1.0,
+    "cost_fc": 28.25098949092398,
+    "cost_bc": 9.632591783813293
+   },
+   "B": {
+    "acc": 0.8397024703152722,
+    "prec": 0.7617540687160941,
+    "rec": 0.4804676361562589,
+    "f1": 0.5892638573177129,
+    "bal": 0.7165951709084875,
+    "sel_f": 0.06950442113921447,
+    "sel_m": 0.1914002655499949,
+    "spd": -0.12189584441078043,
+    "di": 0.36313649272894816,
+    "tpr_f": 0.46525096525096526,
+    "tpr_m": 0.48310471729675475,
+    "eod": -0.017853752045789484,
+    "agree": 1.0,
+    "cost_fc": 41.13320595059369,
+    "cost_bc": 33.4724989763887
+   },
+   "B-blind": {
+    "acc": 0.839975433328784,
+    "prec": 0.7614761476147615,
+    "rec": 0.48246364414029086,
+    "f1": 0.5906790015709548,
+    "bal": 0.7174586095465965,
+    "sel_f": 0.0715607649599013,
+    "sel_m": 0.1914002655499949,
+    "spd": -0.1198395005900936,
+    "di": 0.373880175945781,
+    "tpr_f": 0.47876447876447875,
+    "tpr_m": 0.48310471729675475,
+    "eod": -0.004340238532275997,
+    "agree": 1.0,
+    "cost_fc": 41.1548382694145,
+    "cost_bc": 33.446840453118604
+   }
+  },
+  {
+   "seed": 3,
+   "n_rules": {
+    "A": 16,
+    "B": 40,
+    "B-blind": 40
+   },
+   "baseline": {
+    "acc": 0.7606796779036441,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "bal": 0.5
+   },
+   "A": {
+    "acc": 0.8261908011464446,
+    "prec": 0.621765601217656,
+    "rec": 0.6988879384088965,
+    "f1": 0.65807490938381,
+    "bal": 0.7825649883127286,
+    "sel_f": 0.11778339654445849,
+    "sel_m": 0.34144125958821153,
+    "spd": -0.22365786304375304,
+    "di": 0.3449594717595314,
+    "tpr_f": 0.5996204933586338,
+    "tpr_m": 0.7164429530201343,
+    "eod": -0.11682245966150051,
+    "agree": 1.0,
+    "cost_fc": 28.201310222464855,
+    "cost_bc": 9.607683908830353
+   },
+   "B": {
+    "acc": 0.8413402483963422,
+    "prec": 0.7748837209302326,
+    "rec": 0.4750499001996008,
+    "f1": 0.5890047728477993,
+    "bal": 0.7158150730028237,
+    "sel_f": 0.07079646017699115,
+    "sel_m": 0.18308437626160678,
+    "spd": -0.11228791608461564,
+    "di": 0.38668761159516446,
+    "tpr_f": 0.47438330170777987,
+    "tpr_m": 0.47516778523489933,
+    "eod": -0.0007844835271194617,
+    "agree": 1.0,
+    "cost_fc": 45.530844820526816,
+    "cost_bc": 37.170738364951546
+   },
+   "B-blind": {
+    "acc": 0.8409990446294527,
+    "prec": 0.7730858468677494,
+    "rec": 0.4750499001996008,
+    "f1": 0.5884846344048039,
+    "bal": 0.7155907974129788,
+    "sel_f": 0.07184997892962494,
+    "sel_m": 0.18308437626160678,
+    "spd": -0.11123439733198184,
+    "di": 0.3924418915296163,
+    "tpr_f": 0.47438330170777987,
+    "tpr_m": 0.47516778523489933,
+    "eod": -0.0007844835271194617,
+    "agree": 1.0,
+    "cost_fc": 45.514535280469495,
+    "cost_bc": 37.17032892043128
+   }
+  },
+  {
+   "seed": 4,
+   "n_rules": {
+    "A": 16,
+    "B": 46,
+    "B-blind": 47
+   },
+   "baseline": {
+    "acc": 0.7606796779036441,
+    "prec": 0.0,
+    "rec": 0.0,
+    "f1": 0.0,
+    "bal": 0.5
+   },
+   "A": {
+    "acc": 0.8293298758018288,
+    "prec": 0.6271486349848332,
+    "rec": 0.7074422583404619,
+    "f1": 0.6648800750368485,
+    "bal": 0.7875598301660146,
+    "sel_f": 0.11862685354458663,
+    "sel_m": 0.34652142636933514,
+    "spd": -0.2278945728247485,
+    "di": 0.34233627278836665,
+    "tpr_f": 0.5888501742160279,
+    "tpr_m": 0.7306512103648142,
+    "eod": -0.14180103614878625,
+    "agree": 1.0,
+    "cost_fc": 28.161594103998908,
+    "cost_bc": 9.61136890951276
+   },
+   "B": {
+    "acc": 0.8483008052408899,
+    "prec": 0.7454128440366973,
+    "rec": 0.5560307955517536,
+    "f1": 0.6369426751592356,
+    "bal": 0.7481418892085493,
+    "sel_f": 0.08328255128986391,
+    "sel_m": 0.22669818107080464,
+    "spd": -0.14341562978094075,
+    "di": 0.3673719431557868,
+    "tpr_f": 0.5052264808362369,
+    "tpr_m": 0.5659734060688715,
+    "eod": -0.060746925232634585,
+    "agree": 1.0,
+    "cost_fc": 53.79752968472772,
+    "cost_bc": 41.96233110413539
+   },
+   "B-blind": {
+    "acc": 0.8477548792138665,
+    "prec": 0.7436974789915967,
+    "rec": 0.5551753635585971,
+    "f1": 0.6357551020408163,
+    "bal": 0.7474898976221263,
+    "sel_f": 0.08104814137720902,
+    "sel_m": 0.22803411776795807,
+    "spd": -0.14698597639074906,
+    "di": 0.3554211193067242,
+    "tpr_f": 0.49477351916376305,
+    "tpr_m": 0.5669962495738152,
+    "eod": -0.07222273041005217,
+    "agree": 1.0,
+    "cost_fc": 55.014603521222874,
+    "cost_bc": 42.900504981575
+   }
+  }
+ ],
+ "k_curve": {
+  "1": [
+   {
+    "acc": 0.7647058823529411,
+    "prec": 0.9836065573770492,
+    "rec": 0.01710863986313088,
+    "f1": 0.033632286995515695,
+    "bal": 0.5085094648135965
+   },
+   {
+    "acc": 0.7677084755015695,
+    "prec": 0.9813084112149533,
+    "rec": 0.029940119760479042,
+    "f1": 0.05810736026563365,
+    "bal": 0.5148803496443016
+   },
+   {
+    "acc": 0.7660024566671216,
+    "prec": 1.0,
+    "rec": 0.022241231822070145,
+    "f1": 0.04351464435146443,
+    "bal": 0.5111206159110351
+   },
+   {
+    "acc": 0.7644329193394295,
+    "prec": 0.9661016949152542,
+    "rec": 0.016253207869974338,
+    "f1": 0.031968592260235566,
+    "bal": 0.5080368936990493
+   },
+   {
+    "acc": 0.7667531049542787,
+    "prec": 0.9587628865979382,
+    "rec": 0.026518391787852865,
+    "f1": 0.05160932297447281,
+    "bal": 0.5130797754220505
+   }
+  ],
+  "2": [
+   {
+    "acc": 0.76900504981575,
+    "prec": 0.9841269841269841,
+    "rec": 0.035357855717137156,
+    "f1": 0.06826314340765209,
+    "bal": 0.5175892176226307
+   },
+   {
+    "acc": 0.7734406987853146,
+    "prec": 0.9844559585492227,
+    "rec": 0.054177359566581124,
+    "f1": 0.10270270270270271,
+    "bal": 0.5269541144293837
+   },
+   {
+    "acc": 0.7711205131704654,
+    "prec": 0.9935483870967742,
+    "rec": 0.043912175648702596,
+    "f1": 0.08410704533042054,
+    "bal": 0.5219112327063823
+   },
+   {
+    "acc": 0.7691415313225058,
+    "prec": 0.9769230769230769,
+    "rec": 0.036213287710293696,
+    "f1": 0.06983777838878195,
+    "bal": 0.5179720785012399
+   },
+   {
+    "acc": 0.7710522724170875,
+    "prec": 0.9634146341463414,
+    "rec": 0.04505275163957799,
+    "f1": 0.08608008716970852,
+    "bal": 0.5222572451119752
+   }
+  ],
+  "4": [
+   {
+    "acc": 0.77555616214003,
+    "prec": 0.9780701754385965,
+    "rec": 0.06358711149130311,
+    "f1": 0.11941097724230254,
+    "bal": 0.5315692801558067
+   },
+   {
+    "acc": 0.7791729220690596,
+    "prec": 0.9656357388316151,
+    "rec": 0.0801254633589963,
+    "f1": 0.14797261716692997,
+    "bal": 0.5396141804998086
+   },
+   {
+    "acc": 0.7776033847413676,
+    "prec": 0.9769230769230769,
+    "rec": 0.07242657542058739,
+    "f1": 0.1348553225378285,
+    "bal": 0.5359441570024799
+   },
+   {
+    "acc": 0.7756926436467858,
+    "prec": 0.9867256637168141,
+    "rec": 0.06358711149130311,
+    "f1": 0.11947495312081437,
+    "bal": 0.5316589903917447
+   },
+   {
+    "acc": 0.7784905145352805,
+    "prec": 0.967741935483871,
+    "rec": 0.07698887938408897,
+    "f1": 0.14263074484944532,
+    "bal": 0.5380907436303238
+   }
+  ],
+  "8": [
+   {
+    "acc": 0.787907738501433,
+    "prec": 0.962877030162413,
+    "rec": 0.11833475905332193,
+    "f1": 0.21076688674454036,
+    "bal": 0.5584496976391576
+   },
+   {
+    "acc": 0.791251535416951,
+    "prec": 0.9552845528455285,
+    "rec": 0.13401767892785857,
+    "f1": 0.23505876469117276,
+    "bal": 0.5660220268686121
+   },
+   {
+    "acc": 0.7889313498021018,
+    "prec": 0.9423076923076923,
+    "rec": 0.12574850299401197,
+    "f1": 0.22188679245283016,
+    "bal": 0.5616631633118441
+   },
+   {
+    "acc": 0.7878394977480552,
+    "prec": 0.954337899543379,
+    "rec": 0.11919019104647847,
+    "f1": 0.21191381495564007,
+    "bal": 0.55869799316386
+   },
+   {
+    "acc": 0.7905008871297939,
+    "prec": 0.9396378269617707,
+    "rec": 0.13316224693470202,
+    "f1": 0.23326673326673325,
+    "bal": 0.5652354699282822
+   }
+  ],
+  "16": [
+   {
+    "acc": 0.8125426504708612,
+    "prec": 0.8966597077244259,
+    "rec": 0.24493869404049046,
+    "f1": 0.38477043673012323,
+    "bal": 0.6180286903413181
+   },
+   {
+    "acc": 0.8072881124607616,
+    "prec": 0.906064209274673,
+    "rec": 0.2172797262617622,
+    "f1": 0.3505059797608096,
+    "bal": 0.6050963088113332
+   },
+   {
+    "acc": 0.808516446021564,
+    "prec": 0.9070847851335656,
+    "rec": 0.2226974622184203,
+    "f1": 0.3576007326007326,
+    "bal": 0.6077603216716934
+   },
+   {
+    "acc": 0.8048314453391565,
+    "prec": 0.894993894993895,
+    "rec": 0.2090105503279156,
+    "f1": 0.3388811835413777,
+    "bal": 0.6006477350186272
+   },
+   {
+    "acc": 0.8111095946499249,
+    "prec": 0.8968850698174007,
+    "rec": 0.23809523809523808,
+    "f1": 0.3762956286615592,
+    "bal": 0.6147415277225988
+   }
+  ],
+  "24": [
+   {
+    "acc": 0.8298075610754743,
+    "prec": 0.8347653668208856,
+    "rec": 0.360136869118905,
+    "f1": 0.5031872509960159,
+    "bal": 0.6688546550672124
+   },
+   {
+    "acc": 0.8263272826532005,
+    "prec": 0.8705701078582434,
+    "rec": 0.32221271742229823,
+    "f1": 0.4703433922996878,
+    "bal": 0.6535706988923637
+   },
+   {
+    "acc": 0.8257131158727993,
+    "prec": 0.8435472242249459,
+    "rec": 0.33361847733105215,
+    "f1": 0.4781364936657131,
+    "bal": 0.6570756780662617
+   },
+   {
+    "acc": 0.8226422819707929,
+    "prec": 0.8603174603174604,
+    "rec": 0.3090960935272313,
+    "f1": 0.45479337109293055,
+    "bal": 0.6466535460010786
+   },
+   {
+    "acc": 0.8287157090214275,
+    "prec": 0.8657373440939105,
+    "rec": 0.33646991730824066,
+    "f1": 0.48459958932238195,
+    "bal": 0.6600264720658006
+   }
+  ],
+  "32": [
+   {
+    "acc": 0.8412037668895864,
+    "prec": 0.7926587301587301,
+    "rec": 0.45566010835471915,
+    "f1": 0.5786710121310883,
+    "bal": 0.7090806148663342
+   },
+   {
+    "acc": 0.8384741367544698,
+    "prec": 0.8156146179401993,
+    "rec": 0.42001710863986313,
+    "f1": 0.554488989271598,
+    "bal": 0.6950718000362678
+   },
+   {
+    "acc": 0.8362904326463764,
+    "prec": 0.7835209825997953,
+    "rec": 0.43655546050755634,
+    "f1": 0.5607031679179637,
+    "bal": 0.699304015352908
+   },
+   {
+    "acc": 0.834174969291661,
+    "prec": 0.8150965476887069,
+    "rec": 0.3972055888223553,
+    "f1": 0.5341257668711656,
+    "bal": 0.6844285771329862
+   },
+   {
+    "acc": 0.8364269141531323,
+    "prec": 0.8090200445434298,
+    "rec": 0.4143142286854862,
+    "f1": 0.5479917028097304,
+    "bal": 0.6917718088793897
+   }
+  ],
+  "48": [
+   {
+    "acc": 0.8462535826395523,
+    "prec": 0.7557096247960848,
+    "rec": 0.5283718277730254,
+    "f1": 0.6219164289310287,
+    "bal": 0.7373176982231056
+   },
+   {
+    "acc": 0.8426368227105228,
+    "prec": 0.7735763097949886,
+    "rec": 0.48417450812660395,
+    "f1": 0.5955804980708523,
+    "bal": 0.7197942604327288
+   },
+   {
+    "acc": 0.8397024703152722,
+    "prec": 0.7617540687160941,
+    "rec": 0.4804676361562589,
+    "f1": 0.5892638573177129,
+    "bal": 0.7165951709084875
+   },
+   {
+    "acc": 0.8413402483963422,
+    "prec": 0.7748837209302326,
+    "rec": 0.4750499001996008,
+    "f1": 0.5890047728477993,
+    "bal": 0.7158150730028237
+   },
+   {
+    "acc": 0.8483008052408899,
+    "prec": 0.7454128440366973,
+    "rec": 0.5560307955517536,
+    "f1": 0.6369426751592356,
+    "bal": 0.7481418892085493
+   }
+  ],
+  "64": [
+   {
+    "acc": 0.8462535826395523,
+    "prec": 0.7557096247960848,
+    "rec": 0.5283718277730254,
+    "f1": 0.6219164289310287,
+    "bal": 0.7373176982231056
+   },
+   {
+    "acc": 0.8426368227105228,
+    "prec": 0.7735763097949886,
+    "rec": 0.48417450812660395,
+    "f1": 0.5955804980708523,
+    "bal": 0.7197942604327288
+   },
+   {
+    "acc": 0.8397024703152722,
+    "prec": 0.7617540687160941,
+    "rec": 0.4804676361562589,
+    "f1": 0.5892638573177129,
+    "bal": 0.7165951709084875
+   },
+   {
+    "acc": 0.8413402483963422,
+    "prec": 0.7748837209302326,
+    "rec": 0.4750499001996008,
+    "f1": 0.5890047728477993,
+    "bal": 0.7158150730028237
+   },
+   {
+    "acc": 0.8483008052408899,
+    "prec": 0.7454128440366973,
+    "rec": 0.5560307955517536,
+    "f1": 0.6369426751592356,
+    "bal": 0.7481418892085493
+   }
+  ]
+ },
+ "rules_B": [
+  "IF age=45-54 AND capital-gain=5000+ AND educational-num=Postgrad AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Bachelors AND occupation=Exec-managerial AND workclass=Private THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND educational-num=Postgrad AND gender=Male THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND marital-status=Married-civ-spouse AND workclass=Self-emp-inc THEN >50K",
+  "IF capital-gain=5000+ AND marital-status=Married-civ-spouse AND occupation=Exec-managerial THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Bachelors AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND hours-per-week=41-50 AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND relationship=Not-in-family THEN >50K",
+  "IF age=35-44 AND capital-gain=5000+ AND gender=Male AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND marital-status=Married-civ-spouse THEN >50K",
+  "IF educational-num=Postgrad AND gender=Female AND occupation=Prof-specialty AND relationship=Wife THEN >50K",
+  "IF capital-loss=some AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF educational-num=Postgrad AND gender=Male AND workclass=Self-emp-inc THEN >50K",
+  "IF educational-num=Postgrad AND hours-per-week=41-50 AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF capital-loss=some AND marital-status=Married-civ-spouse AND occupation=Exec-managerial AND workclass=Private THEN >50K",
+  "IF age=45-54 AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF capital-gain=none AND educational-num=Bachelors AND relationship=Husband AND workclass=Self-emp-inc THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND hours-per-week=41-50 AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=none AND capital-loss=some AND educational-num=Bachelors AND marital-status=Married-civ-spouse THEN >50K",
+  "IF occupation=Prof-specialty AND relationship=Wife THEN >50K",
+  "IF gender=Male AND marital-status=Married-civ-spouse AND occupation=Exec-managerial AND workclass=Self-emp-inc THEN >50K",
+  "IF age=35-44 AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF capital-gain=none AND occupation=Exec-managerial AND relationship=Wife AND workclass=Private THEN >50K",
+  "IF age=45-54 AND educational-num=Bachelors AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=41-50 AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF age=45-54 AND capital-loss=none AND relationship=Husband AND workclass=Federal-gov THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=41-50 AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF age=35-44 AND capital-gain=none AND capital-loss=some AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND workclass=Private THEN >50K",
+  "IF age=35-44 AND capital-gain=none AND occupation=Tech-support AND relationship=Husband THEN >50K",
+  "IF educational-num=Bachelors AND occupation=Exec-managerial AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF age=35-44 AND educational-num=Bachelors AND occupation=Prof-specialty AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND educational-num=Bachelors AND marital-status=Married-civ-spouse AND relationship=Wife THEN >50K",
+  "IF capital-gain=none AND gender=Male AND occupation=Tech-support AND relationship=Husband THEN >50K",
+  "IF age=45-54 AND educational-num=Bachelors AND hours-per-week=35-40 AND relationship=Husband THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=35-40 AND occupation=Prof-specialty AND relationship=Husband THEN >50K",
+  "IF age=45-54 AND capital-gain=none AND capital-loss=some AND relationship=Husband THEN >50K"
+ ],
+ "rules_B_blind": [
+  "IF age=45-54 AND capital-gain=5000+ AND educational-num=Postgrad AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Bachelors AND occupation=Exec-managerial AND workclass=Private THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Postgrad THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND marital-status=Married-civ-spouse AND workclass=Self-emp-inc THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=Bachelors AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND marital-status=Married-civ-spouse AND occupation=Exec-managerial THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND occupation=Sales THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND hours-per-week=41-50 THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=College-Assoc AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND capital-loss=none AND educational-num=Bachelors THEN >50K",
+  "IF capital-gain=5000+ AND educational-num=HS AND hours-per-week=35-40 AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=5000+ AND hours-per-week=35-40 THEN >50K",
+  "IF educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty AND relationship=Wife THEN >50K",
+  "IF capital-loss=some AND educational-num=Postgrad AND marital-status=Married-civ-spouse AND occupation=Prof-specialty THEN >50K",
+  "IF educational-num=Postgrad AND workclass=Self-emp-inc THEN >50K",
+  "IF educational-num=Postgrad AND hours-per-week=41-50 AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF capital-loss=some AND marital-status=Married-civ-spouse AND occupation=Exec-managerial AND workclass=Private THEN >50K",
+  "IF age=45-54 AND educational-num=Postgrad AND occupation=Prof-specialty AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND educational-num=Bachelors AND relationship=Husband AND workclass=Self-emp-inc THEN >50K",
+  "IF capital-gain=none AND capital-loss=some AND educational-num=Bachelors AND marital-status=Married-civ-spouse THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND hours-per-week=41-50 AND marital-status=Married-civ-spouse THEN >50K",
+  "IF occupation=Prof-specialty AND relationship=Wife THEN >50K",
+  "IF capital-gain=none AND occupation=Exec-managerial AND relationship=Husband AND workclass=Self-emp-inc THEN >50K",
+  "IF age=35-44 AND educational-num=Postgrad AND occupation=Prof-specialty AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND occupation=Exec-managerial AND relationship=Wife AND workclass=Private THEN >50K",
+  "IF age=45-54 AND educational-num=Bachelors AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=41-50 AND occupation=Exec-managerial AND relationship=Husband THEN >50K",
+  "IF age=45-54 AND capital-loss=none AND relationship=Husband AND workclass=Federal-gov THEN >50K",
+  "IF age=35-44 AND occupation=Tech-support AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=41-50 AND occupation=Prof-specialty AND relationship=Husband THEN >50K",
+  "IF age=45-54 AND capital-loss=some AND marital-status=Married-civ-spouse THEN >50K",
+  "IF educational-num=Bachelors AND occupation=Exec-managerial AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF capital-gain=none AND educational-num=Postgrad AND hours-per-week=35-40 AND relationship=Husband THEN >50K",
+  "IF educational-num=Bachelors AND hours-per-week=41-50 AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF educational-num=Bachelors AND occupation=Prof-specialty AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF capital-gain=none AND educational-num=Bachelors AND marital-status=Married-civ-spouse AND relationship=Wife THEN >50K",
+  "IF capital-gain=none AND marital-status=Married-civ-spouse AND occupation=Tech-support AND relationship=Husband THEN >50K",
+  "IF age=35-44 AND capital-loss=some AND relationship=Husband THEN >50K",
+  "IF capital-gain=none AND educational-num=Bachelors AND relationship=Husband AND workclass=Local-gov THEN >50K",
+  "IF educational-num=Bachelors AND occupation=Sales AND relationship=Husband AND workclass=Private THEN >50K",
+  "IF educational-num=College-Assoc AND hours-per-week=35-40 AND occupation=Prof-specialty AND relationship=Husband THEN >50K"
+ ],
+ "rules_A": [
+  "D1 (prio 0): IF educational-num=Bachelors THEN HIGH_EDU",
+  "D2 (prio 0): IF educational-num=Postgrad THEN HIGH_EDU",
+  "D3 (prio 0): IF occupation=Exec-managerial THEN PROF_ROLE",
+  "D4 (prio 0): IF occupation=Prof-specialty THEN PROF_ROLE",
+  "D5 (prio 0): IF hours-per-week=41-50 THEN LONG_HOURS",
+  "D6 (prio 0): IF hours-per-week=>50 THEN LONG_HOURS",
+  "D7 (prio 0): IF age=35-44 THEN EXPERIENCED",
+  "D8 (prio 0): IF age=45-54 THEN EXPERIENCED",
+  "D9 (prio 0): IF age=55+ THEN EXPERIENCED",
+  "C1 (prio 90): IF capital-gain=5000+ THEN CLASS=>50K",
+  "C2 (prio 80): IF age=<25 THEN CLASS=<=50K",
+  "C3 (prio 70): IF capital-gain=none AND educational-num=Below-HS THEN CLASS=<=50K",
+  "C4 (prio 60): IF EXPERIENCED AND HIGH_EDU AND marital-status=Married-civ-spouse THEN CLASS=>50K",
+  "C5 (prio 55): IF PROF_ROLE AND marital-status=Married-civ-spouse THEN CLASS=>50K",
+  "C6 (prio 50): IF HIGH_EDU AND LONG_HOURS AND PROF_ROLE THEN CLASS=>50K",
+  "C7 (prio 45): IF EXPERIENCED AND LONG_HOURS AND marital-status=Married-civ-spouse THEN CLASS=>50K"
+ ],
+ "proofs": [
+  {
+   "facts": [
+    "age=25-34",
+    "capital-gain=none",
+    "capital-loss=none",
+    "educational-num=Below-HS",
+    "gender=Male",
+    "hours-per-week=35-40",
+    "marital-status=Never-married",
+    "occupation=Machine-op-inspct",
+    "relationship=Own-child",
+    "workclass=Private"
+   ],
+   "true": 0,
+   "A": [
+    "C3"
+   ],
+   "B": [
+    "DEFAULT"
+   ]
+  },
+  {
+   "facts": [
+    "age=35-44",
+    "capital-gain=none",
+    "capital-loss=none",
+    "educational-num=Postgrad",
+    "gender=Male",
+    "hours-per-week=41-50",
+    "marital-status=Married-civ-spouse",
+    "occupation=Exec-managerial",
+    "relationship=Husband",
+    "workclass=Private"
+   ],
+   "true": 1,
+   "A": [
+    "C4",
+    "D7",
+    "D2"
+   ],
+   "B": [
+    "L15"
+   ]
+  },
+  {
+   "facts": [
+    "age=35-44",
+    "capital-gain=none",
+    "capital-loss=none",
+    "educational-num=Postgrad",
+    "gender=Male",
+    "hours-per-week=41-50",
+    "marital-status=Married-civ-spouse",
+    "occupation=Prof-specialty",
+    "relationship=Husband",
+    "workclass=Private"
+   ],
+   "true": 1,
+   "A": [
+    "C4",
+    "D7",
+    "D2"
+   ],
+   "B": [
+    "L20"
+   ]
+  }
+ ]
+}
