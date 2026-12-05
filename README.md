@@ -59,7 +59,7 @@ SPD = P(ŷ=1 | F) − P(ŷ=1 | M). DI = P(ŷ=1 | F) / P(ŷ=1 | M). EOD = TPR(F) 
 ### Figures
 
 <p align="center">
-  <img width="150" height="300" alt="fig1_workflow" src="https://github.com/user-attachments/assets/3482e29f-e8b3-43d5-bff7-f4471b930845" alt="Experiment workflow"><br>
+  <img width="200" height="500" alt="fig1_workflow" src="https://github.com/user-attachments/assets/3482e29f-e8b3-43d5-bff7-f4471b930845" alt="Experiment workflow"><br>
   <em>Figure 1. Experiment workflow.</em>
 </p>
 
