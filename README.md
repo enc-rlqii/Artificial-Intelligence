@@ -1,4 +1,4 @@
-<img width="818" height="583" alt="fig3_gender" src="https://github.com/user-attachments/assets/fc772354-9388-4f98-972d-85800160a9f1" />
+
 # Artificial-Intelligence
 # Rule-Based AI on the Adult Income Dataset
 
@@ -69,7 +69,7 @@ SPD = P(ŷ=1 | F) − P(ŷ=1 | M). DI = P(ŷ=1 | F) / P(ŷ=1 | M). EOD = TPR(F) 
 </p>
 
 <p align="center">
-  <img src="fig3_gender.png" width="420" alt="Share of each gender classed as above 50K"><br>
+  <img width="818" height="583" alt="fig3_gender" src="https://github.com/user-attachments/assets/fc772354-9388-4f98-972d-85800160a9f1" />"Share of each gender classed as above 50K"><br>
   <em>Figure 3. Share of women and men classed as `>50K`, in the data and by each system.</em>
 </p>
 
