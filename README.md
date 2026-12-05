@@ -59,12 +59,12 @@ SPD = P(ŷ=1 | F) − P(ŷ=1 | M). DI = P(ŷ=1 | F) / P(ŷ=1 | M). EOD = TPR(F) 
 ### Figures
 
 <p align="center">
-  <img src="fig1_workflow.png" width="320" alt="Experiment workflow"><br>
+  <img width="689" height="935" alt="fig1_workflow" src="https://github.com/user-attachments/assets/3482e29f-e8b3-43d5-bff7-f4471b930845" alt="Experiment workflow"><br>
   <em>Figure 1. Experiment workflow.</em>
 </p>
 
 <p align="center">
-  <img src="fig2_rule_count.png" width="420" alt="Precision, recall and F1 against number of learned rules"><br>
+  <img width="400" height="200" alt="fig2_rule_count" src="https://github.com/user-attachments/assets/3708d9db-d2b6-4ab1-b409-3a7ad6fec6d5" alt="Precision, recall and F1 against number of learned rules"><br>
   <em>Figure 2. Precision, recall and F1 as the first K learned rules are used (RQ2). Precision stays high while recall builds up gradually.</em>
 </p>
 
