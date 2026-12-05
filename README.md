@@ -1,3 +1,4 @@
+<img width="818" height="583" alt="fig3_gender" src="https://github.com/user-attachments/assets/fc772354-9388-4f98-972d-85800160a9f1" />
 # Artificial-Intelligence
 # Rule-Based AI on the Adult Income Dataset
 
