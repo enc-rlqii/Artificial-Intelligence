@@ -1,4 +1,5 @@
-"""Builds the three paper figures from results.json (run after rule_based_income.py)."""
+"""Builds the paper figures from results.json (run after rule_based_income.py).
+Uses matplotlib and NumPy only. Writes fig1_workflow.png, fig2_rule_count.png, fig3_gender.png."""
 import json
 import numpy as np
 import matplotlib
@@ -8,12 +9,16 @@ from matplotlib.patches import FancyBboxPatch
 
 r = json.load(open("results.json"))
 plt.rcParams.update({"font.family": "serif", "font.size": 8})
+n = r["data"]["n"]
 
-# Figure 1: workflow diagram
+# Figure 1: experimental workflow
 fig, ax = plt.subplots(figsize=(3.3, 4.6)); ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(0, 14)
-steps = ["adult.csv (48,842 records)", "Preprocessing: missing values -> 'Unknown',\ndiscretise numerics, encode as facts",
-         "Stratified 70/30 split (5 seeds)", "Algorithm A: expert rules\nAlgorithm B: learned rules\n(sequential covering, train only)",
-         "Inference: forward chaining and\nbackward chaining (test records)", "Metrics: accuracy, precision, recall,\nF1, balanced accuracy",
+steps = [f"adult.csv ({n:,} records, unmodified)",
+         "Map features: raw columns, '?' kept as a value;\nrule conditions become a record-by-rule matrix",
+         "Stratified 80/20 split (5 seeds)\n80% reference set, 20% test set",
+         "Algorithm A: expert rules (11)\nAlgorithm B: learned rules\n(sequential covering, reference set only)",
+         "Inference: forward chaining and\nbackward chaining (test records)",
+         "Metrics: accuracy, precision, recall,\nF1, balanced accuracy",
          "Fairness: SPD, DI, EOD by gender;\nRQ2 rule-count curve; RQ4 cost"]
 for i, s in enumerate(steps):
     y = 13 - i * 2.0
@@ -23,7 +28,7 @@ for i, s in enumerate(steps):
         ax.annotate("", xy=(5, y - 1.25), xytext=(5, y - 0.8), arrowprops=dict(arrowstyle="->", color="#3b5b8c"))
 fig.savefig("fig1_workflow.png", dpi=250, bbox_inches="tight"); plt.close(fig)
 
-# Figure 2: RQ2 curve
+# Figure 2: precision, recall and F1 against the number of learned rules (RQ2)
 ks = [int(k) for k in r["k_curve"]]
 fig, ax = plt.subplots(figsize=(3.3, 2.5))
 for m, lab, st in [("prec", "Precision", "s--"), ("rec", "Recall", "o-"), ("f1", "F1", "^-")]:
@@ -34,7 +39,7 @@ ax.set_xticks(range(len(ks))); ax.set_xticklabels(ks); ax.set_xlabel("Number of 
 ax.set_ylabel("Test score (>50K class)"); ax.grid(alpha=.3); ax.legend(fontsize=7)
 fig.savefig("fig2_rule_count.png", dpi=250, bbox_inches="tight"); plt.close(fig)
 
-# Figure 3: selection rates by gender
+# Figure 3: share of each gender classed >50K
 fig, ax = plt.subplots(figsize=(3.3, 2.5))
 labs = ["Actual", "A", "B", "B-blind"]
 f = [r["data"]["female_pos"]] + [np.mean([x[m]["sel_f"] for x in r["runs"]]) for m in labs[1:]]
